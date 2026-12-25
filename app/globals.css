@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom properties for the anime voucher generator */
+:root {
+  --bg: #090909;
+  --bg-secondary: #151515;
+  --accent: #FF6A13;
+  --text: #FFFFFF;
+  --text-secondary: #A0A0A0;
+  --success: #22C55E;
+  --error: #EF4444;
+}
+
+/* Background gradient for body */
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* Animated gradient border utility */
+.animate-gradient-border {
+  background: linear-gradient(135deg, var(--accent), #ff8c42, #ff6b35, #FF6A13);
+  background-size: 400% 400%;
+  animation: gradient 3s ease infinite;
+}
+
+@keyframes gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Neon glow utility */
+.neon-glow {
+  box-shadow: 0 0 20px rgba(255, 106, 19, 0.4), 0 0 40px rgba(255, 106, 19, 0.2);
+}
+
+/* Glassmorphism utility */
+.glassmorphism {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Floating particles container */
+.floating-particles {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .no-animate {
+    animation: none !important;
+    transition: none !important;
+  }
+}
